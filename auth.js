@@ -3,8 +3,10 @@ const PASSWORD = "Schottland2026";
 window.addEventListener("load", () => {
 
   if (sessionStorage.getItem("hochzeit_access") === "granted") {
-    return;
-  }
+    document.addEventListener("DOMContentLoaded", () => {
+        document.body.style.display = "block";
+    });
+}
 
   document.body.innerHTML = `
     <div style="
@@ -55,8 +57,9 @@ window.addEventListener("load", () => {
     const entered = document.getElementById("password").value;
 
     if (entered === PASSWORD) {
-      sessionStorage.setItem("hochzeit_access", "granted");
-      location.reload();
+    sessionStorage.setItem("hochzeit_access", "granted");
+    document.body.style.display = "block";
+    location.reload();
     } else {
       document.getElementById("error").textContent =
         "Das Passwort ist nicht korrekt.";
