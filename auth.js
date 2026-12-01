@@ -58,9 +58,8 @@ window.addEventListener("load", () => {
 
     if (entered === PASSWORD) {
     sessionStorage.setItem("hochzeit_access", "granted");
-    document.body.style.display = "block";
     location.reload();
-    } else {
+} else {
       document.getElementById("error").textContent =
         "Das Passwort ist nicht korrekt.";
     }
