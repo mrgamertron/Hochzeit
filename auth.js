@@ -3,9 +3,8 @@ const PASSWORD = "Schottland2026";
 window.addEventListener("load", () => {
 
   if (sessionStorage.getItem("hochzeit_access") === "granted") {
-    document.addEventListener("DOMContentLoaded", () => {
-        document.body.style.display = "block";
-    });
+    document.body.style.display = "block";
+    return;
 }
 
   document.body.innerHTML = `
