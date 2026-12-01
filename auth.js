@@ -1,6 +1,5 @@
 const PASSWORD = "Schottland2026";
 
-document.documentElement.style.visibility = "visible";
 
 window.addEventListener("load", () => {
 
