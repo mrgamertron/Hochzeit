@@ -70,5 +70,4 @@ window.addEventListener("load", () => {
       login();
     }
   });
-
 });
