@@ -1,4 +1,4 @@
-const PASSWORD = "Schottland2026";
+const PASSWORD = "DaCurls27";
 
 window.addEventListener("load", () => {
 
