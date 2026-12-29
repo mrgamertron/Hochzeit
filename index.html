@@ -2,16 +2,27 @@
 <html lang="de">
 
 <head>
-  <script src="auth.js"></script>
-
-  <title>Annika &amp; Nick</title>
-
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
 
+  <title>Annika &amp; Nick</title>
+
+  <!-- Website zunächst ausblenden -->
+  <style>
+    html {
+      background: #013201;
+    }
+
+    body {
+      visibility: hidden;
+    }
+  </style>
+
+  <!-- Passwortprüfung -->
+  <script src="auth.js"></script>
+
   <link rel="stylesheet"
         href="https://fonts.googleapis.com/css2?family=Open+Sans&display=swap">
-
   <link rel="stylesheet" href="style.css">
 </head>
 
@@ -30,7 +41,6 @@
   </nav>
 
   <section class="hero" id="home">
-
     <video class="hero-video" autoplay muted loop playsinline>
       <source src="images/welcome.mp4" type="video/mp4">
     </video>
@@ -42,11 +52,9 @@
       <p>29. Mai 2027, 15:30 &nbsp;|&nbsp; Golf Lounge Resort</p>
       <a class="btn" href="rsvp.html">Anmeldung</a>
     </div>
-
   </section>
 
   <section class="light" id="willkommen" data-bg="willkommen">
-
     <h2>Willkommen auf unserer Hochzeitswebsite</h2>
 
     <p class="sub">
@@ -66,23 +74,17 @@
         Annika und Nick
       </b>
     </p>
-
   </section>
 
   <section class="light" id="bilder">
-
-    <h2> Unsere Liebesreise</h2>
-
+    <h2>Unsere Liebesreise</h2>
     <div class="gal" id="galerie"></div>
-
   </section>
 
   <section class="dark" id="ablauf" data-bg="tagesablauf">
-
     <h2>Tagesablauf</h2>
 
     <ul class="plan">
-
       <li>
         <b>ab 15:30 Uhr</b>
         Eintreffen der Gäste beim Golf Lounge Resort
@@ -92,12 +94,12 @@
         <b>16:00 Uhr</b>
         Beginn der freien Trauung im Sternenzelt
       </li>
-      
+
       <li>
         <b>17:00 Uhr</b>
         Gemeinsames Gruppenfoto direkt im Anschluss an die Trauung
       </li>
-      
+
       <li>
         <b>17:30 Uhr</b>
         Aperolo-Empfang und Spielspaß auf der Terasse der Elblodge
@@ -115,16 +117,13 @@
 
       <li>
         <b>21:00 Uhr</b>
-       Auf zum Dancfloor, schwingt das Tanzbein!
-       bis 3:00 Uhr
+        Auf zum Dancfloor, schwingt das Tanzbein!
+        bis 3:00 Uhr
       </li>
-
     </ul>
-
   </section>
 
   <section class="dark" id="anreise" data-bg="anreise">
-
     <div class="glass">
 
       <h2 style="font-size:1.8rem">
@@ -148,7 +147,7 @@
         <br>
         Für alle die mit dem Camper anreisen wollen gibt es auch die Möglichkeit
         bei der Golf Lounge kostenlos Vorort von Fr–Sa und Sa–So zu stehen, hierfür
-        meldet euch bitte aber vorher bei der Golf Lounge an. Die Stellplätze beim 
+        meldet euch bitte aber vorher bei der Golf Lounge an. Die Stellplätze 
         befinden sich auf einem separaten Schotterparkplatz mit sanitärer Einrichtung.
         <br>
         Darüber hinaus sind wir nur ca. 20 Minuten mit dem Taxi vom Hamburger
@@ -171,11 +170,9 @@
       </a>
 
     </div>
-
   </section>
 
   <section class="dark" id="registry" data-bg="registry">
-
     <div class="glass">
 
       <h2 style="font-size:1.8rem">
@@ -185,10 +182,8 @@
       <h3>Geschenke</h3>
 
       <p>
-       Falls ihr uns etwas schenken möchtet, freuen wir uns sehr übereinen Beitrag zu unseren Flitterwochen auf Sardinien.
-
+        Falls ihr uns etwas schenken möchtet, freuen wir uns sehr übereinen Beitrag zu unseren Flitterwochen auf Sardinien.
         Darüber hinaus träumen wir von den eigenen vier Wänden und sparen auf unser zukünftiges Eigenheim. Mit eurem Geschenk helft ihr uns, diesen Traum Wirklichkeit werden zu lassen.
-
         Bei Fragen könnt ihr euch gerne an unsere Trauzeuginnen und Trauzeugen wenden.
         <br>
         Wir freuen uns echt sehr auf Euch!
@@ -214,11 +209,9 @@
       </p>
 
     </div>
-
   </section>
 
   <section class="dark" id="kontakt" data-bg="trauzeugen">
-
     <h2>Unsere Trauzeugen</h2>
 
     <p class="txt">
@@ -229,13 +222,16 @@
     <div class="zeugen">
 
       <div class="card">
-
         <div class="ph" data-bg="nele"></div>
 
         <div>
           <small>Trauzeugin von Annika</small>
           <h3>Nele Werner</h3>
-          <p>Busy Biene, eigentlich Nordlicht, aber nach München ausgewandert, und wandert dort fröhlich die Alpen ab.</p>
+
+          <p>
+            Busy Biene, eigentlich Nordlicht, aber nach München ausgewandert,
+            und wandert dort fröhlich die Alpen ab.
+          </p>
 
           <a href="https://wa.me/4915258408316">
             WhatsApp
@@ -245,19 +241,20 @@
             E-Mail
           </a>
         </div>
-
       </div>
 
       <div class="card">
-
         <div class="ph" data-bg="florian"></div>
 
         <div>
           <small>Trauzeuge von Nick</small>
           <h3>Florian Seebacher</h3>
-          <p> "Ich kann das alles nicht mehr"
-            
-            Wenn er nicht gerade einen Marathon läuft oder dafür trainiert, steht er am Zapfhahn oder seiner Siebträgermaschine</p>
+
+          <p>
+            "Ich kann das alles nicht mehr"
+            Wenn er nicht gerade einen Marathon läuft oder dafür trainiert,
+            steht er am Zapfhahn oder seiner Siebträgermaschine.
+          </p>
 
           <a href="https://wa.me/491725152101">
             WhatsApp
@@ -267,18 +264,16 @@
             E-Mail
           </a>
         </div>
-
       </div>
 
     </div>
-
   </section>
 
   <section class="gold" data-bg="abschluss">
 
     <p class="sub" style="color:#2a2f3a">
       Wir freuen uns riesig darauf den Tag mit Euch zu verbringen!
-      Bitte meldet euch spätestens bis zum 16.04.2027 über den "Anmelden" Knopf zurück. 
+      Bitte meldet euch spätestens bis zum 16.04.2027 über den "Anmelden" Knopf zurück.
     </p>
 
     <h2>
